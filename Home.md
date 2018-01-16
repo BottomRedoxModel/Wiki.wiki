@@ -1,7 +1,7 @@
 Welcome to the Bottom RedOx model wiki!
 
 Bottom RedOx Model(BROM) is a group of coupled benthic-pelagic models for simulation of water and sediment biogeochemistry. 
-BROM is compatible with the Framework for Aquatic Biogeochemical Models[FABM](https://github.com/fabm-model).
+BROM is compatible with the Framework for Aquatic Biogeochemical Models [FABM](https://github.com/fabm-model).
 It consists of transport models (BROM_transport and IPBM) and biogeochemical model BROM_biogeochemistry. 
 
 [Published version](https://www.geosci-model-dev.net/10/453/2017/) (BROM v.1.1) could be found here  :
