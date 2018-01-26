@@ -1,2 +1,8 @@
 Case scenario for Hardangerfjorden 
-![https://goo.gl/maps/L4YHMJLCcGT2](https://goo.gl/maps/L4YHMJLCcGT2)
+
+
+Cofiguration: 
+
+2DBP - 2D version of [BROM_transport ](https://github.com/BottomRedoxModel/brom-git)
++
+[BROM_biogeochemistry](https://github.com/BottomRedoxModel/brom_niva_module)
