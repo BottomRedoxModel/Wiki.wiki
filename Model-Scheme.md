@@ -1,1 +1,1 @@
-[[Wiki/Figures/Coupled cycles_19.pdf|alt=octocat]]
+[[Wiki/Figures/Coupled cycles_19.pdf]]
