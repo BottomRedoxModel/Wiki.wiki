@@ -1,1 +1,2 @@
-[[Wiki/Figures/Coupled cycles_19.pdf]]
+
+![Figure example](https://github.com/BottomRedoxModel/Wiki/blob/master/Figures/BROM_v1_1_Coupled%20cycles_19.png)
