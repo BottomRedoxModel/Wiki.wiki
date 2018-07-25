@@ -1,1 +1,1 @@
-![image](https://github.com/BottomRedoxModel/Wiki/blob/master/Figures/Coupled%20cycles_19.pdf)
+[[Wiki/Figures/Coupled cycles_19.pdf|alt=octocat]]
