@@ -1,0 +1,1 @@
+![](https://github.com/BottomRedoxModel/Wiki/blob/master/Figures/Coupled%20cycles_19.pdf)
