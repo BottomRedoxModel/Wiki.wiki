@@ -1,0 +1,1 @@
+[Full version of Wiki](https://github.com/BottomRedoxModel/Wiki/wiki)
