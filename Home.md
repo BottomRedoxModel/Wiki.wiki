@@ -1,3 +1,4 @@
+
 ## Welcome to the Bottom RedOx model wiki!
 
 **Bottom RedOx Model(BROM)** is a group of coupled benthic-pelagic models for simulation of water and sediment biogeochemistry. 
@@ -9,6 +10,17 @@ It consists of transport models:
 
 and biogeochemical model:
 * BROM_biogeochemistry
+
+### Case scenarios: 
+Case scenarios for different geographical positions are in repositories with names "data_Name_of_case"
+
+1. Urmia lake [data_urmia](https://github.com/BottomRedoxModel/data_urmia)
+1. Berre lagoon [data_berre](https://github.com/BottomRedoxModel/data_berre)
+1. Hardangerfjord [data_hardangerfjord](https://github.com/BottomRedoxModel/data_hardangerfjord)
+1. Eastern Baltic Sea [data_baltic](https://github.com/BottomRedoxModel/data_baltic)
+1. Lindesnes [data_lindesnes](https://github.com/BottomRedoxModel/data_lindesnes)
+1. Laptev Sea, SPBM + BROM_biogeochemistry [data_spbm_laptev](https://github.com/BottomRedoxModel/data_spbm_laptev)
+
 
 ### Publicatons:
 1. [Bottom RedOx Model (BROM v.1.1): a coupled benthic–pelagic model for simulation of water and sediment biogeochemistry](https://www.geosci-model-dev.net/10/453/2017/)
@@ -23,12 +35,3 @@ and biogeochemical model:
 Since publications, the code has been significantly changed. 
 Here are current versions of [BROM_transport](https://github.com/BottomRedoxModel/brom-git), [BROM_biogeochemistry](https://github.com/BottomRedoxModel/brom_niva_module) and [SPBM](https://github.com/BottomRedoxModel/IPBM). 
 
-### Case scenarios: 
-Case scenarios for different geographical positions are in repositories with names "data_Name_of_case"
-
-1. Urmia lake [data_urmia](https://github.com/BottomRedoxModel/data_urmia)
-1. Berre lagoon [data_berre](https://github.com/BottomRedoxModel/data_berre)
-1. Hardangerfjord [data_hardangerfjord](https://github.com/BottomRedoxModel/data_hardangerfjord)
-1. Eastern Baltic Sea [data_baltic](https://github.com/BottomRedoxModel/data_baltic)
-1. Lindesnes [data_lindesnes](https://github.com/BottomRedoxModel/data_lindesnes)
-1. Laptev Sea, SPBM + BROM_biogeochemistry [data_spbm_laptev](https://github.com/BottomRedoxModel/data_spbm_laptev)
