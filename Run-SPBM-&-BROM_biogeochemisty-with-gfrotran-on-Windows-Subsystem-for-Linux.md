@@ -60,7 +60,11 @@ git clone https://github.com/BottomRedoxModel/data_spbm_laptev.git #for Arctic C
     export FABMDIR='~/fabm'
     export BROMDIR='~/brom_niva_module'
 
-**5. Buld solution**
+  run it 
+
+    source ~/.bashrc
+
+**5. Build solution**
 
    Go to SPBM folder `cd SPBM`, Run bash script build_release.sh to make build
 
